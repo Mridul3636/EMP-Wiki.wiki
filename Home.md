@@ -84,20 +84,28 @@ Manual follow-ups, reliance on memory, and fragmented reporting lead to delays, 
 
 ***
 
-Quick Links
+## Quick Links
 
-* [Core Philosophy & WHY](https://github.com/Mridul3636/EMP-Wiki/wiki/Home/Core-Philosophy)
+- [Core Philosophy & WHY](Core-Philosophy)  
+  System-first thinking, execution principles, and why EMP exists.
 
-* [Getting Started](https://github.com/Mridul3636/EMP-Wiki/wiki/Home/Getting-Started)
+- [Getting Started](Getting-Started)  
+  Step-by-step onboarding for Employees, Managers, and Admins.
 
-* [Features](https://github.com/Mridul3636/EMP-Wiki/wiki/Home/Features)
+- [Features](Features)  
+  Detailed breakdown of EMP’s task, attendance, payroll, reminder, and reporting systems.
 
-* [Roles & Permissions](https://github.com/Mridul3636/EMP-Wiki/wiki/Home/Roles-and-Permissions)
+- [Roles & Permissions](Roles-and-Permissions)  
+  Clear responsibility boundaries for Employees, Managers, and Admins.
 
-* [System Architecture & Developer Guide](https://github.com/Mridul3636/EMP-Wiki/wiki/Home/System-Architecture)
+- [System Architecture & Developer Guide](System-Architecture)  
+  Modular architecture, core engines, and design principles.
 
-* [Open Source vs EMP Cloud](https://github.com/Mridul3636/EMP-Wiki/wiki/Home/Open-Source-vs-EMP-Cloud)
+- [Open Source vs EMP Cloud](Open-Source-vs-EMP-Cloud)  
+  Deployment options, responsibilities, and trade-offs.
 
-* [FAQ & Troubleshooting](https://github.com/Mridul3636/EMP-Wiki/wiki/Home/FAQ)
+- [FAQ & Troubleshooting](FAQ)  
+  Common questions, issues, and system behavior explanations.
 
-* [Contact / Contribution Guide](https://github.com/Mridul3636/EMP-Wiki/wiki/Home/Contact)
+- [Contact / Contribution Guide](Contact)  
+  Support, bug reporting, documentation, and contribution guidelines.
