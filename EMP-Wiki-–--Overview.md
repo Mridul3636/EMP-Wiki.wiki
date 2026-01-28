@@ -7,12 +7,12 @@ EMP (Employee Max Portal) is a system-first Business Operating System designed t
 EMP shifts operational responsibility from people to systems—creating clarity, predictable execution, and outcome-driven performance at scale.
 
 ***
-Why EMP Exists
+# Why EMP Exists?
 
 In most organizations, a large portion of daily effort is spent coordinating work instead of executing it.
 Manual follow-ups, reliance on memory, and fragmented reporting lead to delays, errors, and stress.
 
-EMP addresses these problems by:
+## EMP addresses these problems by:
 
 * Removing coordination tax through automated task tracking and follow-ups
 
@@ -35,19 +35,49 @@ EMP addresses these problems by:
 * Creating calm, predictable, and stress-free operations
 
 ***
-Core Principles of EMP
+# Core Principles of EMP
 
 1. System First
-* The system remembers. Humans focus on execution.
+> The system remembers. Humans focus on execution.
 
 2. Visibility Over Micromanagement
-* Progress and ownership are visible to all stakeholders.
+>  Progress and ownership are visible to all stakeholders.
 
 3. Outcome-Driven Execution
-* Success is measured by results, timelines, and quality.
+> Success is measured by results, timelines, and quality.
 
 4. Proactive Alerts & Automated Reporting
-* Ensures timely follow-ups and consistent reporting.
+>  Ensures timely follow-ups and consistent reporting.
 
 5. Clear Ownership & Roles
-* Responsibilities and expectations are always explicit.
+>  Responsibilities and expectations are always explicit.
+
+***
+# Target Audience
+## Employees
+
+* Track assigned tasks and goals
+
+* Update work status
+
+* Submit leave and requests
+
+* Monitor personal performance
+
+## Managers
+
+* Monitor workflows and ownership
+
+* Approve tasks and requests
+
+* Track KPIs and outcomes
+
+* Generate reports instantly
+
+## Admins / HR
+
+* Configure policies and roles
+
+* Define workflows and permissions
+
+* Oversee organizational setup
