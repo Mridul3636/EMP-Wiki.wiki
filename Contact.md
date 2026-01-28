@@ -1,109 +1,80 @@
-# Contact / Contribution Guide
+## Contact – Sohub (EMP Team)
 
-This page explains how to get in touch with the EMP team, report issues, and contribute in a way that aligns with EMP’s core philosophy.
+For any communication related to EMP, including support, clarification, or contributions, please contact the EMP coordination point listed below.
+
+EMP follows a **system-first communication approach**. Before reaching out, ensure the issue is not already documented in the Wiki or FAQ. Direct communication should be used only when system-level clarity is required.
 
 ---
 
-## Contact & Support
+## Primary Contact
 
-EMP is designed to minimize the need for human intervention. When support is required, communication should be **clear, structured, and actionable**.
+**Sohub**  
+EMP – Coordination & Support  
 
-### Use Support Channels For
-- Bug reports  
-- System issues  
-- Clarification on documented behavior  
+📩 **Email:** sohub@example.com  
+📱 **Telegram:** @sohub_support  
+💬 **Discord:** sohub#1234  
+🔗 **LinkedIn:** https://www.linkedin.com/in/sohub  
 
-### Include These Details
-- Clear description of the issue  
-- Steps to reproduce (if applicable)  
+> _Note: Contact details are placeholders and may be updated as the system evolves._
+
+---
+
+## When to Contact
+
+You may contact Sohub for the following reasons:
+
+- Clarification on documented system behavior  
+- Reporting bugs or unexpected system actions  
+- Guidance on using EMP correctly  
+- Documentation-related feedback  
+- Contribution discussions (non-code or integration-related)  
+
+EMP discourages ad-hoc or informal communication for routine usage questions that are already documented.
+
+---
+
+## How to Contact (Best Practices)
+
+To ensure efficient handling, include the following information in your message:
+
+- Clear and concise problem description  
+- Steps to reproduce the issue (if applicable)  
 - Expected behavior vs actual behavior  
-- Relevant screenshots or logs  
+- Relevant screenshots, logs, or timestamps  
+- Role (Employee / Manager / Admin)  
 
-Unclear or incomplete reports increase coordination overhead and slow down resolution.
-
----
-
-## Bug Reports
-
-Bug reports should focus on **system behavior**, not assumptions.
-
-A good bug report includes:
-- What action was performed  
-- What the system did  
-- What the system was expected to do  
-- Frequency of occurrence  
-
-Well-structured reports help keep EMP predictable and stable.
+Messages without sufficient context may be delayed or redirected to documentation.
 
 ---
 
-## Feature Suggestions
+## Response Expectations
 
-EMP prioritizes **clarity, stability, and system-driven execution** over feature quantity.
+- Typical response time: **1–2 business days**  
+- Critical system issues may be prioritized  
+- Non-system-related requests may not receive immediate responses  
 
-Before suggesting a feature, consider:
-- Does this reduce human coordination?  
-- Does it improve visibility or accountability?  
-- Does it align with EMP’s system-first philosophy?  
-
-Requests that add complexity without reducing effort may be rejected.
+EMP aims to reduce dependency on direct support through strong documentation and predictable system behavior.
 
 ---
 
-## Documentation Contributions
+## Contribution Discussions
 
-Documentation is treated as a **core system component**, not an afterthought.
+If you wish to contribute to EMP:
 
-Contributions are welcome for:
-- Clarifying existing behavior  
-- Improving structure and readability  
-- Fixing inconsistencies or outdated sections  
+- Documentation improvements are encouraged  
+- Suggestions must align with EMP’s system-first philosophy  
+- Features that increase manual control or coordination overhead may be rejected  
 
-Documentation should explain **why something exists**, not just how it works.
-
----
-
-## Code & Technical Contributions
-
-EMP’s core system logic is intentionally controlled to ensure consistency and reliability.
-
-Where applicable:
-- Infrastructure-related contributions may be accepted  
-- Integration improvements may be reviewed  
-- Changes must preserve system behavior and philosophy  
-
-All contributions are evaluated based on long-term system impact.
+All contributions are evaluated based on long-term system clarity and stability.
 
 ---
 
-## Community Conduct
+## Important Note
 
-EMP values:
-- Clear communication  
-- Respect for system design decisions  
-- Outcome-focused discussions  
-
-Discussions driven by personal preference instead of system reasoning are discouraged.
+EMP is designed to scale through **structure and systems**, not continuous human intervention.  
+If repeated clarification is required, the system—not the people—should improve.
 
 ---
 
-## Final Note
-
-EMP is not designed to maximize customization or manual control.  
-It is designed to create **calm, predictable, and scalable execution**.
-
-If a request requires repeated explanation, the system—not people—should improve.
-
----
-
-## Related Pages
-- [Home](Home)  
-- [Core Philosophy & WHY](Core-Philosophy)  
-- [Getting Started](Getting-Started)  
-- [Features](Features)  
-- [Roles & Permissions](Roles-and-Permissions)  
-- [FAQ & Troubleshooting](FAQ)  
-
----
-
-© EMP. All rights reserved.
+_Last updated: Placeholder content. Contact details will be finalized in future revisions._
