@@ -81,3 +81,23 @@ Manual follow-ups, reliance on memory, and fragmented reporting lead to delays, 
 * Define workflows and permissions
 
 * Oversee organizational setup
+
+***
+
+Quick Links
+
+* [Core Philosophy & WHY](https://github.com/Mridul3636/EMP-Wiki/wiki/Home/Core-Philosophy)
+
+* [Getting Started](https://github.com/Mridul3636/EMP-Wiki/wiki/Home/Getting-Started)
+
+* [Features](https://github.com/Mridul3636/EMP-Wiki/wiki/Home/Features)
+
+* [Roles & Permissions](https://github.com/Mridul3636/EMP-Wiki/wiki/Home/Roles-and-Permissions)
+
+* [System Architecture & Developer Guide](https://github.com/Mridul3636/EMP-Wiki/wiki/Home/System-Architecture)
+
+* [Open Source vs EMP Cloud](https://github.com/Mridul3636/EMP-Wiki/wiki/Home/Open-Source-vs-EMP-Cloud)
+
+* [FAQ & Troubleshooting](https://github.com/Mridul3636/EMP-Wiki/wiki/Home/FAQ)
+
+* [Contact / Contribution Guide](https://github.com/Mridul3636/EMP-Wiki/wiki/Home/Contact)
